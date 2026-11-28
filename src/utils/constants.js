@@ -24,7 +24,7 @@ export const CONTACT_INFO = {
     whatsapp: '+977 98XXXXXXXX',
   },
   address: {
-    street: 'Thamel Marg',
+    street: 'Thankot',
     city: 'Kathmandu',
     country: 'Nepal',
   },
@@ -93,7 +93,7 @@ export const PRODUCTS = [
     category: 'hoodies',
     description: 'Premium heavyweight cotton hoodie with oversized fit. Features kangaroo pocket and embroidered logo.',
     images: [
-      'https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600',
+      'https://images.unsplash.\com/photo-1556821840-3a63f95609a7?w=600',
       'https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?w=600',
     ],
     sizes: ['S', 'M', 'L', 'XL'],
